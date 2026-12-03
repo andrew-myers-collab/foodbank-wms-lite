@@ -1,5 +1,7 @@
 # foodbank-wms-lite
 
+[![ci](https://github.com/andrew-myers-collab/foodbank-wms-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/foodbank-wms-lite/actions/workflows/ci.yml)
+
 ## Problem
 A small food bank often tracks stock on paper or in a spreadsheet. Food that expires first sits at the back of the shelf, and donations arrive with no lot or expiry record. This tool keeps stock by lot and expiry date in one local file. It takes donations by barcode scan, and it prints pick lists that use the first-expired-first-out rule. It runs on one computer, with no accounts and no internet.
 
